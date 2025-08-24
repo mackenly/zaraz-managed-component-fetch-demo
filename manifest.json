@@ -1,0 +1,7 @@
+{
+  "name": "MC Fetch",
+  "namespace": "mc-fetch",
+  "description": "A Managed Component to demo fetch",
+  "icon": "assets/icon.svg",
+  "permissions": {}
+}
